@@ -1,0 +1,10 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# macOS
+.DS_Store
+
+# files the notebook writes while running
+validation_sample.csv
